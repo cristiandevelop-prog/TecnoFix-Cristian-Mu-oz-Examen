@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>contacto</title>
+    <title>Contacto</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
     <div class="contenedor principal">
       <a href="contacto.html" class="logo">
         <img src="images/logo.svg" alt="Logo de TecnoFix" class="logo-img" width="56" height="56">
-        <span class="logo-texto">TecnoFix</span>
+        <span class="logo_texto">TecnoFix</span>
       </a>
       <p class="eslogan">¡Reparamos tu tecnologia, cuidamos tu tiempo!</p>
     </div>
@@ -22,7 +22,7 @@
     <!-- Barra de navegacion de la pagina -->
   <nav class="navbar" aria-label="Navegacion principal">
     <div class="contenedor">
-      <ul class="nav-lista">
+      <ul class="nav_lista">
         <li><a href="index.html" class="navegacion_activa" aria-current="page">Inicio</a></li>
         <li><a href="servicios.html" class="navegacion">Servicios</a></li>
         <li><a href="productos.html" class="navegacion">Productos</a></li>
@@ -32,12 +32,93 @@
     </div>
   </nav>
 
+   <!-- contenido principal -->
+  <main class="principal">
+
+    <!-- Header del apartado de contactanos-->
+    <section class="banner_p">
+      <div class="contenedor">
+        <h1 class="banner_titulo">Contacto</h1>
+        <p class="banner_texto">Solicita una revision y te respondemos el mismo dia.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contacto_">
+
+        <!-- Datos de TecnoFix -->
+        <article class="contacto_datos">
+          <h2 class="tarjeta_titulo">Datos</h2>
+          <address class="direccion">
+            TecnoFix Servicio Tecnico<br>
+            Calle 3a# 56-104, Lomas de Granada<br>
+            Popayan, Cauca<br>
+            WhatsApp: <a href="https://wa.me/573226021290">3226021290</a><br>
+            Correo: <a href="cristian@tecnofix.com">cristian@tecnofix.com</a>
+          </address>
+          <p><strong>Horario:</strong> lunes a sabado de 8:00 a.m. a 6:00 p.m.</p>
+        </article>
+
+        <!-- Formulario para las solicitudes -->
+        <article class="tarjeta_formulario">
+          <h2 class="tarjeta_titulo">Solicitar un servicio</h2>
+          <form class="formulario">
+
+        <!-- Datos personales pincipales  -->
+            <div class="campo">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Escribe tu Nombre" required minlength="3">
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electronico</label>
+              <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+
+            <div class="campo">
+              <label for="celular">Celular</label>
+              <input type="tel" id="celular" name="celular" placeholder="3123456789" required pattern="[0-9]{10}" title="Escribe 10 numeros">
+            </div>
+
+            <!-- Menu de seleccion de servicio -->
+            <div class="campo">
+              <label for="servicio">Servicio</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="mantenimiento">Mantenimiento preventivo</option>
+                <option value="formateo">Formateo e instalacion de sistema</option>
+                <option value="pantalla">Cambio de pantalla</option>
+                <option value="bateria">Cambio de bateria</option>
+                <option value="teclado">Cambio de teclado</option>
+                <option value="ssd">Cambio de disco a SSD</option>
+                <option value="virus">Eliminacion de virus</option>
+                <option value="accesorio">Pedido de accesorio</option>
+              </select>
+            </div>
+
+            <!-- Campo de la descripcion del problema -->
+            <div class="campo">
+              <label for="descripcion">Descripcion del problema</label>
+              <textarea id="descripcion" name="descripcion" rows="5" placeholder="Describenos tu problema con todo lujo de detalle para poderte ayudar" required></textarea>
+            </div>
+
+            <!-- Botones -->
+            <div class="grupo_botones">
+              <button type="submit" class="btn-acento">Enviar</button>
+              <button type="reset" class="btn-secundario">Limpiar</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
 
   <!-- pie de pagina: derechos y contacto -->
   <footer class="pie">
     <div class="contenedor pie_contenido">
       <p>&copy; 2026 TecnoFix. Todos los derechos reservados.</p>
-      <p>Popayan, Cauca Tec. Cristian Muñoz <a href="cristian@tecnofix.com" class="footer_enlace">cristian@tecnofix.com</a></p>
+      <p>Popayan, Cauca. Tec. Cristian Muñoz <a href="cristian@tecnofix.com" class="footer_enlace">cristian@tecnofix.com</a></p>
     </div>
   </footer>
 </body>
