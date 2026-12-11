@@ -243,6 +243,15 @@ a {
   background-color: #212121;
 }
 
+/* Video de YouTube */
+.video_youtube {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
 .video_texto {
   text-align: center;
   margin-top: 8px;
