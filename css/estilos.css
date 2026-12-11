@@ -38,7 +38,10 @@ a {
   padding: 18px 0;
 }
 
-.contenido_principal {
+.contenedor_principal {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -99,6 +102,12 @@ a {
 
 .navegacion:hover {
   background-color: #0D47A1;
+}
+
+/* Enlace activo de la navegacion: resalta la vista actual */
+.navegacion.activo {
+  color: #FFB300;
+  border-bottom-color: #FFB300;
 }
 
 /* Estilos para el banner */
@@ -314,4 +323,79 @@ a {
 
 .formulario .botones {
   justify-content: flex-start;
+}
+
+/* Contenedores de las secciones */
+.contenedor_banner,
+.contenedor_servicios,
+.contenedor_productos,
+.contenedor_footer,
+.contacto_ {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Efecto al pasar el mouse por los botones */
+.btn_acento:hover, .btn-acento:hover {
+  background-color: #FFA000;
+  border-color: #FFA000;
+}
+
+.btn_claro:hover {
+  background-color: #FFFFFF;
+  color: #0D47A1;
+}
+
+.btn_secundario:hover, .btn-secundario:hover {
+  background-color: #1976D2;
+  color: #FFFFFF;
+}
+
+/* Diseno responsivo para tablet */
+@media (max-width: 900px) {
+  .menu_tres {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contacto_ {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Diseno responsivo para celular */
+@media (max-width: 600px) {
+  .contenedor_principal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav_lista {
+    flex-direction: column;
+  }
+
+  .navegacion {
+    text-align: center;
+    border-bottom: 1px solid #0D47A1;
+  }
+
+  .navegacion.activo {
+    background-color: #0D47A1;
+  }
+
+  .menu_tres {
+    grid-template-columns: 1fr;
+  }
+
+  .botones {
+    flex-direction: column;
+  }
+
+  .banner, .banner_p {
+    padding: 40px 0;
+  }
+
+  .banner_titulo {
+    font-size: 1.7rem;
+  }
 }
