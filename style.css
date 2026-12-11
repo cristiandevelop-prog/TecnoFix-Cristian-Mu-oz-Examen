@@ -267,3 +267,51 @@ a {
   font-weight: 700;
   color: #0D47A1;
 }
+
+/* Aviso de garantia */
+.aviso {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto 50px;
+  padding: 16px;
+  background-color: #FFF8E1;
+  border-left: 5px solid #FFB300;
+}
+
+/* Contacto */
+.contacto_ {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.direccion {
+  font-style: normal;
+  margin-bottom: 12px;
+}
+
+/* Formulario */
+.campo {
+  margin-bottom: 16px;
+}
+
+.campo label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.campo input,.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #BDBDBD;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.formulario .botones {
+  justify-content: flex-start;
+}
