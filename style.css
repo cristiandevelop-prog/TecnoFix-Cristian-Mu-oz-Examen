@@ -140,10 +140,8 @@ a {
   margin-top: 20px;
 }
 
-.btn_acento,
-.btn-acento,
-.btn_claro,
-.btn_secundario,
+.btn_acento, .btn-acento,
+.btn_claro, .btn_secundario,
 .btn-secundario {
   display: inline-block;
   padding: 10px 22px;
@@ -163,8 +161,7 @@ a {
   color: #FFFFFF;
 }
 
-.btn_secundario,
-.btn-secundario {
+.btn_secundario, .btn-secundario {
   background-color: #FFFFFF;
   border-color: #1976D2;
   color: #1976D2;
@@ -192,7 +189,7 @@ a {
   margin-top: 28px;
 }
 
-/* Grilla de tres columnas */
+/* Grid de tres columnas */
 .menu_tres {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -200,4 +197,59 @@ a {
   width: 90%;
   max-width: 1100px;
   margin: 0 auto;
+}
+
+/* Estilos de todas las tarjetas */
+.tarjeta,
+.tarjeta_producto,
+.contacto_datos,
+.tarjeta_formulario {
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 2px 8px #0000001A;
+  border-top: 4px solid #1976D2;
+}
+
+.tarjeta_titulo {
+  color: #0D47A1;
+  margin-bottom: 10px;
+}
+
+/* Productos */
+.tarjeta_producto {
+  text-align: center;
+}
+
+.producto_img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 0 auto 16px;
+}
+
+.producto_precio {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0D47A1;
+  margin-bottom: 12px;
+}
+
+/* Video */
+.video_marco {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background-color: #212121;
+}
+
+.video_texto {
+  text-align: center;
+  margin-top: 8px;
+  color: #555555;
 }
